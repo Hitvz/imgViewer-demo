@@ -9,7 +9,7 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.*
+import androidx.compose.material3.*
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Edit
@@ -81,7 +81,7 @@ fun MemoryScreen(
                     )
                 }
             }
-            Box(modifier = Modifier.background(MaterialTheme.colors.background)) {
+            Box(modifier = Modifier.background(MaterialTheme.colorScheme.background)) {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Headliner("Note")
                     Collapsible(picture.description, onEdit = { edit = true })
@@ -111,16 +111,16 @@ fun MemoryScreen(
                     }
                     Headliner("Place")
                     val locationShape = RoundedCornerShape(10.dp)
-                    LocationVisualizer(
-                        Modifier.padding(horizontal = 12.dp)
-                            .clip(locationShape)
-                            .border(1.dp, Color.Gray, locationShape)
-                            .fillMaxWidth()
-                            .height(200.dp),
-                        gps = picture.gps,
-                        title = picture.name,
-                        parentScrollEnableState = verticalScrollEnableState,
-                    )
+//                    LocationVisualizer(
+//                        Modifier.padding(horizontal = 12.dp)
+//                            .clip(locationShape)
+//                            .border(1.dp, Color.Gray, locationShape)
+//                            .fillMaxWidth()
+//                            .height(200.dp),
+//                        gps = picture.gps,
+//                        title = picture.name,
+//                        parentScrollEnableState = verticalScrollEnableState,
+//                    )
                     Spacer(Modifier.height(50.dp))
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
                         IconWithText(Icons.Default.Delete, "Delete") {

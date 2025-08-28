@@ -1,13 +1,8 @@
 package space.xxhui
 
-import androidx.compose.ui.window.Window
 import androidx.compose.ui.window.application
+import space.xxhui.view.ImageViewerDesktop
 
 fun main() = application {
-    Window(
-        onCloseRequest = ::exitApplication,
-        title = "imgViewer-demo",
-    ) {
-        App()
-    }
+    ImageViewerDesktop()
 }

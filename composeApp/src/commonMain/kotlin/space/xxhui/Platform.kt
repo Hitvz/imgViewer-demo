@@ -1,7 +1,14 @@
 package space.xxhui
 
-interface Platform {
-    val name: String
-}
+import androidx.compose.ui.graphics.vector.ImageVector
+import kotlinx.coroutines.CoroutineDispatcher
 
-expect fun getPlatform(): Platform
+expect class PlatformStorableImage
+
+expect fun createUUID(): String
+
+expect val ioDispatcher: CoroutineDispatcher
+
+expect val isShareFeatureSupported: Boolean
+
+expect val shareIcon: ImageVector
